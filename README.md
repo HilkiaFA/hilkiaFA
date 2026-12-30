@@ -1,84 +1,132 @@
-<h1 align="center">Hi 👋, I'm Hilkia Farrel Azaria</h1>
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Student+%7C+Developer+%7C+Game+Dev+Enthusiast;Full-Stack+Software+Engineer;Building+with+Laravel+%26+Flutter" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:ff2d75&text=HILKIA%20FARREL%20AZARIA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=PRESS%20START%20TO%20CONTINUE&descAlignY=60&animation=fadeIn" width="100%" alt="Hilkia Farrel Azaria" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=FF2D75&center=true&vCenter=true&width=600&height=50&lines=Loading+player...;Class%3A+Full-Stack+Engineer;Side+class%3A+Gameplay+Programmer;Building+with+Laravel+%26+Flutter" alt="Typing animation" />
+
+<img src="https://komarev.com/ghpvc/?username=hilkiaFA&label=PLAYERS%20VISITED&color=ff2d75&style=for-the-badge" alt="Profile views" />
+
+### 🕹️ MAIN MENU
+
+[**🧙 Character**](#character) • [**🌳 Skill Tree**](#skills) • [**💬 Talk**](#talk) • [**📊 Stats**](#stats) • [**📫 Party Invite**](#contact)
+
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hilkiaFA&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</p>
+---
+
+<a name="character"></a>
+
+## 🧙 Character Sheet
+
+```csharp
+public class Hilkia : Player
+{
+    public string Class        => "Student Developer";
+    public string Dream        => "Gameplay Programmer & Full-Stack Engineer";
+    public string[] MainWeapon => new[] { "Java", "C#", "Laravel", "Flutter" };
+    public string[] Exploring  => new[] { "Database Management", "Unity", "AI" };
+
+    public void Update()
+    {
+        Learn();
+        Build();
+        Debug.Log("Level up!");
+    }
+}
+```
+
+## 📜 Quest Log
+
+- [ ] 🗡️ **Main Quest:** Become a Gameplay Programmer
+- [ ] 🛡️ **Main Quest:** Become a Full-Stack Engineer
+- [ ] 🔮 **Side Quest:** Explore AI
+- [ ] 🗄️ **Side Quest:** Master Database Management
 
 ---
 
-<table align="center">
-  <tr>
-    <td width="50%">
-      <h3 align="center">👨‍💻 About Me</h3>
-      <ul>
-        <li>🌱 I’m currently exploring <b>Database Management, Game Dev (Unity), and AI</b>.</li>
-        <li>🚀 Aspiring to be a <b>Gameplay Programmer</b> & <b>Full-Stack Engineer</b>.</li>
-        <li>💬 Ask me about <b>Java, C#, and Laravel</b>.</li>
-        <li>👨‍💻 Check out my projects on <a href="https://github.com/hilkiaFA">GitHub</a>.</li>
-        <li>📫 How to reach me: <b><a href="mailto:hilkiafarrel13@gmail.com">hilkiafarrel13@gmail.com</a></b></li>
-      </ul>
-    </td>
-    <td width="50%" align="center">
-      <h3 align="center">🔗 Connect with Me</h3>
-      <br>
-      <a href="https://instagram.com/hilkia1408_" target="_blank">
-        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-      </a>
-      <br><br>
-      <a href="mailto:hilkiafarrel13@gmail.com" target="_blank">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-      </a>
-    </td>
-  </tr>
-</table>
+<a name="skills"></a>
 
----
+## 🌳 Skill Tree
 
-<h3 align="center">🛠️ Languages and Tools</h3>
-
-<p align="center">
-  <!-- Frontend & Mobile -->
-  <a href="https://flutter.dev" target="_blank"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/></a>
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
-  
-  <br>
-  
-  <!-- Backend & Database -->
-  <a href="https://laravel.com" target="_blank"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/></a>
-  <a href="https://www.php.net" target="_blank"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/></a>
-  <a href="https://dev.java/" target="_blank"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java"/></a>
-  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/></a>
-  <a href="https://unity.com/" target="_blank"><img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/></a>
-  
-  <br>
-
-  <!-- Tools -->
-  <a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
-</p>
-
----
-
-<h3 align="center">📊 GitHub Stats & Top Languages</h3>
+```mermaid
+graph LR
+    H((Hilkia)) --> W[🌐 Web]
+    H --> M[📱 Mobile]
+    H --> G[🎮 Game]
+    H --> D[🗄️ Data]
+    W --> W1[HTML / CSS / JS]
+    W --> W2[Bootstrap]
+    W --> W3[PHP / Laravel]
+    M --> M1[Flutter]
+    M --> M2[Java]
+    G --> G1[C#]
+    G --> G2[Unity]
+    D --> D1[MySQL]
+```
 
 <div align="center">
-  <!-- Alternatif Top Languages (Pie Chart) -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hilkiaFA&theme=radical" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=flutter,html,css,bootstrap,js,laravel,php,java,cs,unity,mysql,git&perline=6" alt="Flutter, HTML, CSS, Bootstrap, JavaScript, Laravel, PHP, Java, C#, Unity, MySQL, Git" />
 </div>
+
+---
+
+<a name="talk"></a>
+
+## 💬 NPC Dialogue (click an option!)
+
+<details>
+<summary><b>▶ "Who are you?"</b></summary>
 <br>
-<div align="center">
-  <!-- Alternatif General Stats -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hilkiaFA&theme=radical" alt="GitHub General Stats" />
-</div>
+
+> A student who likes turning ideas into apps and games. 🎮
+
+</details>
+
+<details>
+<summary><b>▶ "What can we talk about?"</b></summary>
 <br>
+
+> Java, C#, and Laravel. Ask away!
+
+</details>
+
+<details>
+<summary><b>▶ "Open the secret chest 🎁"</b></summary>
+<br>
+
+> 🏆 **Achievement unlocked: Curious Explorer**
+> You read further than most visitors. [Claim your reward: say hi!](mailto:hilkiafarrel13@gmail.com)
+
+</details>
+
+---
+
+<a name="stats"></a>
+
+## 📊 Player Stats
+
 <div align="center">
-  <!-- Streak (Masih menggunakan yang lama karena lancar) -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hilkiaFA&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hilkiaFA&theme=radical" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hilkiaFA&theme=radical" alt="Top languages" />
+  <br>
+  <img src="https://streak-stats.demolab.com?user=hilkiaFA&theme=radical" alt="GitHub streak" />
+</div>
+
+
+---
+
+<a name="contact"></a>
+
+<div align="center">
+
+## 📫 Invite Me to Your Party
+
+<a href="mailto:hilkiafarrel13@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://instagram.com/hilkia1408_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://github.com/hilkiaFA"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f0c29,50:302b63,100:ff2d75" width="100%" alt="" />
+
+**GAME SAVED 💾 Thanks for playing!**
+
 </div>
